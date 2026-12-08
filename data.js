@@ -492,3 +492,77 @@ const MODULES = [
     ]
   }
 ];
+const EXTRA = [
+  [
+    "Distingue un acto o condición insegura de una lesión: ambos se reportan según el procedimiento.",
+    "La prevención es responsabilidad compartida, con obligaciones específicas de empleador y trabajadores.",
+    "Si detectas peligro grave, aléjate, comunica y sigue los mecanismos de suspensión segura del trabajo.",
+    "Ejercicio mental: identifica peligro, exposición, consecuencia y control en tu puesto."
+  ],
+  [
+    "Probabilidad: posibilidad de que ocurra el evento; severidad: magnitud potencial de su consecuencia.",
+    "Riesgo inicial: antes de controles; residual: después de implementar y verificar los controles.",
+    "Una matriz no sustituye mediciones, criterios técnicos ni requisitos legales.",
+    "Antes de iniciar, confirma personal autorizado, equipo, ambiente y cambios respecto a lo planeado."
+  ],
+  [
+    "Eliminación: retirar la fuente del peligro; sustitución: reemplazarla por una alternativa menos peligrosa.",
+    "Ingeniería: guardas, extracción localizada, separación física o automatización segura.",
+    "Administración: procedimientos, capacitación, permisos, señalización y supervisión.",
+    "El EPP depende de selección, uso y mantenimiento; verifica también si el control genera peligros nuevos."
+  ],
+  [
+    "Cabeza: casco adecuado; ojos y cara: protección compatible con partículas, salpicaduras o radiación según exposición.",
+    "Oído y respiración: selección según evaluación de exposición y requisitos aplicables.",
+    "Manos y pies: materiales, resistencia y talla adecuados; evita guantes donde puedan generar atrapamiento según la tarea.",
+    "Antes de usar: inspecciona, ajusta, confirma compatibilidad y conoce limitaciones y reemplazo."
+  ],
+  [
+    "Pictogramas SGA: llama, corrosión, calavera, exclamación, peligro para la salud y otros según clasificación.",
+    "La HDS tiene 16 secciones, entre ellas identificación de peligros, primeros auxilios, controles de exposición y derrames.",
+    "No trasvases a envases de alimentos ni mezcles sustancias sin evaluación y autorización.",
+    "Mantén etiquetas legibles, hojas accesibles y almacenamiento compatible."
+  ],
+  [
+    "Conoce alarmas, rutas, punto de reunión, responsables y números de emergencia de tu centro.",
+    "Clases comunes: A sólidos ordinarios, B líquidos/gases inflamables, C equipo eléctrico energizado, D metales combustibles y K aceites de cocina, según clasificación aplicable.",
+    "No uses elevadores durante evacuación salvo que el plan y equipo específicamente lo permitan.",
+    "En un conato, solo actúa si estás capacitado, tienes el agente adecuado y una salida segura; si no, evacúa."
+  ],
+  [
+    "Una guarda retirada, un paro de emergencia o un botón apagado no prueban aislamiento.",
+    "Identifica todas las fuentes de energía y posibles movimientos por gravedad o presión.",
+    "El procedimiento LOTO debe definir responsables, dispositivos, verificación y restauración autorizada.",
+    "No reinicies ni intervengas un equipo con bloqueo ajeno; comunica al responsable."
+  ],
+  [
+    "En altura verifica superficies, protección colectiva, condiciones meteorológicas y rescate.",
+    "En espacios confinados evalúa atmósfera, energías, acceso, comunicación y rescate según procedimiento.",
+    "La autorización no elimina el riesgo: los controles deben mantenerse durante toda la actividad.",
+    "Interrumpe el trabajo si cambian las condiciones o falla un control crítico."
+  ],
+  [
+    "Diferencia peligro agudo de exposición crónica: ambos pueden causar daño.",
+    "El control en la fuente suele ser preferible a limitar exclusivamente la exposición individual.",
+    "Considera frecuencia, duración, intensidad y vías de exposición (inhalación, piel, ingestión).",
+    "Reporta síntomas y condiciones; evaluación médica y mediciones corresponden a personal competente."
+  ],
+  [
+    "Aspecto: consumo de agua; impacto: reducción de disponibilidad del recurso.",
+    "Los residuos deben clasificarse, separarse y almacenarse conforme al procedimiento y normativa.",
+    "No descargues sustancias al drenaje sin autorización; controla fugas y reporta desviaciones.",
+    "Registra consumos, emisiones y residuos para encontrar oportunidades de reducción."
+  ],
+  [
+    "Recoge hechos verificables, no suposiciones: qué ocurrió, dónde, cuándo y bajo qué condiciones.",
+    "Distingue causas inmediatas (situación observada) de fallas sistémicas (diseño, mantenimiento, gestión).",
+    "Una acción debe eliminar o reducir el riesgo, no limitarse a recordar que se tenga cuidado.",
+    "Verifica implementación y eficacia; comunica lecciones aprendidas sin divulgar datos personales."
+  ],
+  [
+    "NOM: requisito obligatorio cuando aplica; ISO: sistema de gestión que no reemplaza requisitos legales.",
+    "Comisión de seguridad e higiene: participa en recorridos, identificación y seguimiento de condiciones.",
+    "Indicadores reactivos: incidentes y lesiones; preventivos: inspecciones, capacitación y cierre de acciones.",
+    "Consulta el marco normativo STPS según actividad, riesgos y centro de trabajo."
+  ]
+];
